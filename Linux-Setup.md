@@ -41,3 +41,73 @@ Ubuntu installation process will start automatically from the previous step.
 * Wait for the installation to complete. Click on Restart now.
 * On the screen showing Please remove the installation medium and press Enter, just press Enter.
 * Note that Python 3 comes pre-installed with Ubuntu.
+
+# Enable Bidirectional Clipboard
+This step is optional but highly recommended. It allows you to copy-paste text and files from your Windows host to your Linux VM and vice-versa. It's pretty much indispensable in the context of this tutorial., otherwise you'll have to retype everything manually in your Linux VM.
+
+* In your Linux VM in the top menu, click on Devices > Insert Guest Additions CD Image.
+* The autorun starts, click on Run.
+* Authenticate yourself with your superuser password defined during the installation.
+* When prompted to Press Return to close this window, just press Enter.
+* Open a terminal window and type the following command: `sudo adduser <your_user> vboxsf`
+* Shutdown your Linux VM.
+* In the VirtualBox Manager window, follow the steps below:
+* Select your Linux VM, click on Settings button.
+* In General > Advanced > Shared Clipboard, select Bidirectional.
+* Click on Shared folders button in the bottom left corner
+* Click on the small Add new shared folder icon in the top right corner
+* Select the folder path you want share. This will allow you to access your Windows host folder from your Linux VM. In particular to copy files from your Window host.
+* Select Auto-mount. Click on OK.
+* Click on OK to close the Settings window.
+* Restart your Linux VM.
+
+# Install Git
+During this tutorial we will use Ubisoft's internal instance of GitLab as a version control system.
+
+* Click on the Ubuntu icon in the top left corner to open the search bar
+* Type Terminal to look for the command line tool. Click on the Terminal icon.
+* In the left toolbar, you can right-click on the Terminal icon and click on Lock it to launcher (you'll need it often).
+* Type the following commands and follow the installation steps (if any).
+```
+sudo apt-get update
+sudo apt-get install git
+git config --global http.sslVerify false
+```
+
+# Install UnixODBC
+In most of cases we will use ODBC connections to connect to Teradata (or potentially to any other type of database.) This requires to install UnixODBC. Type the following command in your terminal window and follow the installation steps.
+```
+sudo apt-get install unixodbc-dev
+```
+
+# Install Atom
+Because you'll be producing code, you need a modern IDE (Integrated Development Environment). You can use the one of your choice but we recommend to use Atom which is open source and integrates well with Git. it's also very elegant and has a strong library of plugins.
+
+* Open Firefox and navigate to the following URL: [https://github.com/atom/atom/releases](https://github.com/atom/atom/releases)
+* Download the file atom-amd64.deb from the last stable release
+* In a terminal window, type the following commands: 
+```
+cd Downloads/
+sudo dpkg -i atom-amd64.deb
+```
+Once the installation is complete you can start Atom by searching it from the Ubuntu search bar.
+
+* Click on the Ubuntu icon in the top left corner to open the search bar
+* Type Atom. Click on the Atom icon.
+* In the left toolbar, you can right-click on the Atom icon and click on Lock it to launcher (you'll need it often).
+
+# Install a Linter
+A linter is a program that analyzes your code to detect potential errors before you actually run it. In the context of Python it is also following the style guide defined by PEP 8 (Python Enhancement Proposal 8) to ensure consistent formatting according to best practices. In short, it helps you produce better code, faster. If you are using Atom as an IDE, we'll install a linting package called flake8. In your Linux VM, open a terminal window an run the following commands:
+```
+sudo apt-get install python3-pip
+sudo pip3 install --upgrade pip
+sudo pip3 install flake8
+```
+* pip is a package manager for Python and helps you install other Python packages from the Python Package Index (PyPI).
+* flake8 is the Python package used by the linter plugin we will install in Atom.
+
+Open Atom and follow the steps below:
+* Navigate to the menu at the top of the Atom window Packages > Settings View > Install Packages/Themes
+* In the Settings tab under the Install Packages section, search for linter-flake8.
+* In the search results for the plugin linter-flake8, click on Install.
+* When you modify your first Python file in Atom, flake8 will prompt you to install dependencies. Just say Yes.
