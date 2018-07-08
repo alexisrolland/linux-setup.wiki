@@ -111,3 +111,12 @@ Open Atom and follow the steps below:
 * In the Settings tab under the Install Packages section, search for linter-flake8.
 * In the search results for the plugin linter-flake8, click on Install.
 * When you modify your first Python file in Atom, flake8 will prompt you to install dependencies. Just say Yes.
+
+# Create a Python Virtual Environment
+A virtual environment is an isolated working copy of Python which allows you to work on a specific project without affecting other projects. You can install the venv package, create and activate your virtual environment by typing the following commands in a terminal window. In the example below, the virtual environment is name myenv:
+```
+$ sudo apt-get install python3-venv
+$ python3 -m venv path_to_your_venv/myenv
+$ source path_to_your_venv/myenv/bin/activate
+```
+Remark: The last command above is used to activate your virtual environment. You can deactivate it by typing `deactivate` in your terminal.
