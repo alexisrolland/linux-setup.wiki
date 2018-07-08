@@ -103,8 +103,8 @@ sudo apt-get install python3-pip
 sudo pip3 install --upgrade pip
 sudo pip3 install flake8
 ```
-* pip is a package manager for Python and helps you install other Python packages from the Python Package Index (PyPI).
-* flake8 is the Python package used by the linter plugin we will install in Atom.
+Pip is a package manager for Python and helps you install other Python packages from the Python Package Index (PyPI).
+Flake8 is the Python package used by the linter plugin we will install in Atom.
 
 Open Atom and follow the steps below:
 * Navigate to the menu at the top of the Atom window Packages > Settings View > Install Packages/Themes
