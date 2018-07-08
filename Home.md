@@ -69,15 +69,15 @@ During this tutorial we will use Ubisoft's internal instance of GitLab as a vers
 * In the left toolbar, you can right-click on the Terminal icon and click on Lock it to launcher (you'll need it often).
 * Type the following commands and follow the installation steps (if any).
 ```
-sudo apt-get update
-sudo apt-get install git
-git config --global http.sslVerify false
+$ sudo apt-get update
+$ sudo apt-get install git
+$ git config --global http.sslVerify false
 ```
 
 # Install UnixODBC
 In most of cases we will use ODBC connections to connect to Teradata (or potentially to any other type of database.) This requires to install UnixODBC. Type the following command in your terminal window and follow the installation steps.
 ```
-sudo apt-get install unixodbc-dev
+$ sudo apt-get install unixodbc-dev
 ```
 
 # Install Atom
@@ -87,8 +87,8 @@ Because you'll be producing code, you need a modern IDE (Integrated Development 
 * Download the file atom-amd64.deb from the last stable release
 * In a terminal window, type the following commands: 
 ```
-cd Downloads/
-sudo dpkg -i atom-amd64.deb
+$ cd Downloads/
+$ sudo dpkg -i atom-amd64.deb
 ```
 Once the installation is complete you can start Atom by searching it from the Ubuntu search bar.
 
@@ -99,9 +99,9 @@ Once the installation is complete you can start Atom by searching it from the Ub
 # Install a Linter
 A linter is a program that analyzes your code to detect potential errors before you actually run it. In the context of Python it is also following the style guide defined by PEP 8 (Python Enhancement Proposal 8) to ensure consistent formatting according to best practices. In short, it helps you produce better code, faster. If you are using Atom as an IDE, we'll install a linting package called flake8. In your Linux VM, open a terminal window an run the following commands:
 ```
-sudo apt-get install python3-pip
-sudo pip3 install --upgrade pip
-sudo pip3 install flake8
+$ sudo apt-get install python3-pip
+$ sudo pip3 install --upgrade pip
+$ sudo pip3 install flake8
 ```
 Pip is a package manager for Python and helps you install other Python packages from the Python Package Index (PyPI).
 Flake8 is the Python package used by the linter plugin we will install in Atom.
