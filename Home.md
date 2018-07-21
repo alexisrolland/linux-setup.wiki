@@ -121,7 +121,7 @@ $ source path_to_your_venv/myenv/bin/activate
 Remark: The last command above is used to activate your virtual environment. You can deactivate it by typing `deactivate` in your terminal.
 
 # Install Docker for Ubuntu
-In order to install Docker, open a terminal window and run the following commands. First we need to add Docker repository to your Linux repository:
+First we need to add Docker repository to your Linux repository. Execute the following commands in a terminal window:
 ```
 $ sudo apt-get update
 $ sudo apt-get install apt-transport-https ca-certificates curl software-properties-common
