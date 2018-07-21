@@ -143,7 +143,7 @@ Add your user to the docker group to setup permissions:
 $ sudo usermod -a -G docker <username>
 ```
 
-Test your Docker installation
+Test your Docker installation:
 ```
 $ docker run hello-world
 $ docker image ls
