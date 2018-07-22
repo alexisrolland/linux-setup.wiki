@@ -70,7 +70,9 @@ In the VirtualBox Manager window, follow the steps below:
 ```
 $ sudo apt-get update
 $ sudo apt-get install git
-$ git config --global http.sslVerify false  # Use this command only if you work with self-signed certificates
+
+# Use this command only if you work with self-signed certificates
+$ git config --global http.sslVerify false
 ```
 
 # Install UnixODBC
