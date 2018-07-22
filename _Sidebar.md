@@ -2,9 +2,9 @@
 
 [Download a Virtualization Software](https://github.com/alexisrolland/linux-setup/wiki#download-a-virtualization-software)
 
-[Create Your Virtual Machine](https://github.com/alexisrolland/linux-setup/wiki#create-your-virtual-machine)
+[Create a Virtual Machine](https://github.com/alexisrolland/linux-setup/wiki#create-a-virtual-machine)
 
-[Install Ubuntu on Your Virtual Machine](https://github.com/alexisrolland/linux-setup/wiki#install-ubuntu-on-your-virtual-machine)
+[Install Ubuntu](https://github.com/alexisrolland/linux-setup/wiki#install-ubuntu)
 
 [Enable Bidirectional Clipboard](https://github.com/alexisrolland/linux-setup/wiki#enable-bidirectional-clipboard)
 
