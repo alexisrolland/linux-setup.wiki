@@ -16,7 +16,7 @@ You can use any virtualization software you want, but for this tutorial we'll us
 
 > Modern CPUs include hardware virtualization features that help accelerate virtual machines created in VirtualBox, VMware, Hyper-V, and other apps. But those features aren’t always enabled by default. You might to enable the Intel VT-x feature in your BIOS.
 
-# Create Your Virtual Machine
+# Create a Virtual Machine
 Start VirtualBox and follow the steps below:
 
 * Click on the New button and provide the following information:
@@ -31,7 +31,7 @@ Start VirtualBox and follow the steps below:
 * Click on the Start button to start your virtual machine.
 * As a start-up disk select the Ubuntu .iso file you downloaded in the previous step. Click Start.
 
-# Install Ubuntu on Your Virtual Machine
+# Install Ubuntu
 Ubuntu installation process will start automatically from the previous step.
 
 * Select your language and click on Install Ubuntu.
