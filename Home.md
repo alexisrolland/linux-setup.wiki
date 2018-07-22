@@ -1,3 +1,5 @@
+Just some recipes to get your Linux workstation setup.
+
 # Download a Linux Image
 You can download an image of any Linux distribution you're familiar with. For this tutorial we'll use **Ubuntu**, in particular because it's quite user friendly for Linux beginners.
 
